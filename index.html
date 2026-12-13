@@ -202,7 +202,7 @@ c-349 -73 -616 -321 -708 -660 -31 -114 -31 -335 0 -450 70 -260 249 -474 495
 <main id="view"></main>
 <footer class="band"><div class="in">
   <div class="flock"><svg><use href="#mk"/></svg><span>Koło Naukowe<br>Procesów Poznawczych</span></div>
-  <div><p>kontakt@adres-kola.pl</p><p>Wydział, uczelnia · sala</p><p>Facebook · Instagram · LinkedIn</p></div>
+  <div><p><a href="mailto:knpp.research@gmail.com">knpp.research@gmail.com</a></p><p>Wydział, uczelnia · sala</p><p>Facebook · Instagram · LinkedIn</p></div>
 </div></footer>
 
 <script src="dane.js"></script>
@@ -270,7 +270,7 @@ const route=()=>{const h=location.hash.slice(1)||'start';let html,sec=h;
  links.innerHTML=nav.map(([k,l])=>`<a href="#${k}"${k==sec?' aria-current="page"':''}>${l}</a>`).join('');
  window.scrollTo(0,0)};
 view.addEventListener('click',e=>{const b=e.target.closest('#filters button');if(b){fType=b.dataset.t;document.getElementById('tlBox').innerHTML=tlHtml()}});
-view.addEventListener('submit',e=>{e.preventDefault();const msg=e.target.querySelector('.msg');if(msg)msg.textContent='Formularz jeszcze nie działa. Napisz do nas na e-mail koła.'});
+view.addEventListener('submit',e=>{e.preventDefault();const msg=e.target.querySelector('.msg');if(msg)msg.textContent='Formularz jeszcze nie działa. Napisz do nas: knpp.research@gmail.com'});
 addEventListener('hashchange',route);
 route();
 }
