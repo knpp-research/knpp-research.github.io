@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koło Naukowe Procesów Poznawczych · KNPP</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Koło Naukowe Procesów Poznawczych: studenckie badania nad pamięcią roboczą, pamięcią długotrwałą i interferencją.">
+<link rel="icon" href="assets/KNPP-znak-niebieski.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/KNPP-znak-niebieski.png">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Playfair+Display:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1330);--ink:light-dark(#111633,#eef0ff);--soft:light-dark(#eef1ff,#161f48);--mut:light-dark(#4a5175,#b4bbe0);--line:light-dark(#d9ddf3,#2a356a);--blue:#2f4bd6;--deep:#1a2a8c;--cor:#ff5a3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cor);outline-offset:2px}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.narrow{max-width:760px}
+.pre{background:var(--cor);color:#fff;text-align:center;font-size:14px;padding:6px 16px}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:10px max(5vw,16px);display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand svg{width:40px;height:40px}
+.brand span{font:500 15px/1.1 "Playfair Display",Georgia,serif;text-transform:uppercase}
+.links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;font-size:15px}
+.links a:hover,.links a[aria-current=page]{background:rgba(255,255,255,.16)}
+.lang{flex:none;font-weight:600;font-size:14px;border:1.5px solid rgba(255,255,255,.6);border-radius:99px;padding:6px 12px}
+@media(max-width:900px){.brand span{display:none}}
+.hero{background:var(--blue);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;min-height:min(74vh,600px)}
+.hero h1{font:500 clamp(38px,6vw,68px)/1.02 "Playfair Display",Georgia,serif;text-transform:uppercase}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:44ch;color:#e3e7ff;margin:22px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;font-size:16px;cursor:pointer}
+.btn.f{background:#fff;color:var(--blue);border-color:#fff}
+.btn.b{background:var(--blue);color:#fff;border-color:var(--blue)}
+.art{position:relative;justify-self:center;width:min(100%,440px);aspect-ratio:1}
+.art svg{width:100%;height:100%;color:#fff;position:relative}
+.art .halo{position:absolute;inset:6%;border-radius:50%;background:var(--deep)}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr;min-height:0}.art{width:min(75%,320px)}}
+.phead{background:var(--blue);color:#fff}
+.phead h1{font-size:clamp(32px,5vw,52px);max-width:22ch}
+.phead p{color:#e3e7ff;max-width:62ch;margin:14px 0 0;font-size:18px}
+.crumb{font-size:14px;color:#cfd6ff;margin-bottom:14px;display:block;text-decoration:none}
+.crumb:hover{text-decoration:underline}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.meta span{background:rgba(255,255,255,.15);border-radius:99px;padding:5px 14px;font-size:14px;font-weight:600}
+h2.s{font-size:clamp(28px,3.6vw,42px);margin-bottom:12px}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 28px;font-size:17px}
+.more{display:inline-block;margin-top:22px;font-weight:600;color:var(--blue)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));border-top:2px solid var(--ink)}
+.facts div{padding:16px 16px 16px 0}.facts b{display:block;font:700 24px/1.1 "Space Grotesk",sans-serif}.facts span{color:var(--mut);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:10px;background:var(--soft);border-radius:18px;padding:22px;text-decoration:none;border:2px solid transparent;transition:border-color .15s}
+.card:hover{border-color:var(--blue)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+.card h3{font-size:22px}.card p{margin:0;color:var(--mut);font-size:15px}
+.card .go{margin-top:auto;font-weight:600;color:var(--blue);font-size:15px}
+.card .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.chip{font-size:13px;font-weight:600;border-radius:99px;padding:3px 11px;background:var(--bg);color:var(--ink);white-space:nowrap}
+.chip.on{background:var(--blue);color:#fff}.chip.c{background:var(--cor);color:#fff}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.area{background:var(--bg);border-radius:18px;padding:22px}
+.area svg{width:60px;height:60px;color:var(--blue);margin-bottom:10px}
+.area h3{font-size:20px;margin-bottom:6px}.area p{margin:0;color:var(--mut);font-size:15px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+.prose h2{font-size:26px;margin:34px 0 10px}.prose h2:first-child{margin-top:0}
+.prose p,.prose li{font-size:17px;max-width:68ch}
+.side{background:var(--soft);border-radius:18px;padding:22px;display:grid;gap:14px;position:sticky;top:84px}
+@media(max-width:860px){.side{position:static}}
+.side div b{display:block;font-size:13px;color:var(--mut);font-weight:600}
+.fig{border:2px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--mut);margin:12px 0}
+.fig svg{width:100%;max-width:440px;height:auto;color:var(--blue);opacity:.35}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.steps i{font-style:normal;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 17px "Space Grotesk",sans-serif}
+.steps b{display:block}.steps span{color:var(--mut);font-size:15px}
+.files{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.files a{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:var(--soft);text-decoration:none;font-weight:600}
+.files a span{color:var(--mut);font-weight:400;font-size:14px}
+.act{background:var(--ink);color:var(--bg)}
+.act .lead{color:light-dark(#b4bbe0,#4a5175)}
+.counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin-bottom:26px}
+.counts div{border-top:3px solid var(--cor);padding-top:10px}
+.counts b{display:block;font:700 clamp(34px,5vw,54px)/1 "Space Grotesk",sans-serif}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+.filters button[aria-pressed=true]{background:currentColor}
+.filters button[aria-pressed=true] span{color:var(--blue);filter:invert(0)}
+.act .filters button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:15px 0;border-top:1px solid rgba(128,140,200,.35)}
+.tl time{font:700 15px "Space Grotesk",sans-serif;color:var(--cor)}
+.tl b{display:block;font-size:17px}.tl span{font-size:15px;opacity:.78}
+.tl .t{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 8px;margin-right:8px;background:var(--blue);color:#fff;vertical-align:2px}
+@media(max-width:560px){.tl li{grid-template-columns:1fr;gap:4px}}
+.grants{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.gr{border-radius:18px;padding:24px;background:var(--blue);color:#fff}
+.gr small{color:#cfd6ff;font-size:14px}.gr h3{font-size:21px;margin:8px 0}.gr p{margin:0;color:#e3e7ff;font-size:15px}
+.sup{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:var(--soft);border-radius:20px;padding:22px;margin-bottom:22px}
+.av{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font:700 21px "Space Grotesk",sans-serif;color:#fff;background:var(--blue);flex:none}
+.sup .av{width:92px;height:92px;font-size:30px;background:var(--ink);color:var(--bg)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.mem{display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px;border:1px solid var(--line)}
+.mem b{display:block}.mem span{font-size:14px;color:var(--mut)}
+.post{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;padding:22px 0;border-top:1px solid var(--line);text-decoration:none}
+.post:hover h3{color:var(--blue)}
+.post .th{aspect-ratio:1;border-radius:16px;display:grid;place-items:center}
+.post .th svg{width:56%;color:#fff}
+.post h3{font-size:23px;margin:6px 0}.post p{margin:0;color:var(--mut)}
+.post small{color:var(--mut);font-size:14px}
+@media(max-width:560px){.post{grid-template-columns:72px minmax(0,1fr);gap:14px}.post h3{font-size:19px}.post p{display:none}}
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:760px){.join{grid-template-columns:1fr}}
+form{background:var(--soft);border-radius:20px;padding:22px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,textarea,select{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
+form button{min-height:48px;border:0;border-radius:99px;background:var(--blue);color:#fff;font:600 16px Inter,sans-serif;cursor:pointer}
+.msg{font-size:14px;color:var(--mut);min-height:1.4em;margin:0}
+footer{background:var(--blue);color:#fff}
+footer .in{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:center}
+.flock{display:flex;align-items:center;gap:16px}.flock svg{width:68px;height:68px}
+.flock span{font:500 19px/1.1 "Playfair Display",serif;text-transform:uppercase}
+footer p{margin:0;color:#dfe4ff;font-size:15px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="0 0 2518 2518"><g transform="translate(0.000000,2518.000000) scale(0.100000,-0.100000)"
+fill="currentColor" stroke="none">
+<path d="M12384 24670 c-1779 -130 -3057 -1813 -2699 -3552 119 -578 420
+-1121 856 -1543 135 -131 279 -249 524 -433 351 -263 477 -374 605 -532 123
+-152 154 -200 248 -385 41 -81 92 -240 134 -420 25 -108 31 -532 9 -640 -43
+-211 -119 -426 -194 -550 -64 -105 -88 -140 -140 -205 -422 -527 -1127 -677
+-1732 -369 -157 80 -325 200 -490 349 -174 158 -673 650 -940 927 -543 561
+-679 762 -960 1413 -192 444 -293 612 -482 804 -222 223 -467 329 -768 329
+-193 1 -299 -23 -460 -103 -658 -325 -782 -1173 -248 -1703 199 -197 345 -282
+928 -537 572 -250 742 -374 1419 -1034 739 -720 999 -1016 1146 -1302 171
+-333 204 -731 90 -1075 -290 -870 -1385 -1269 -2295 -835 -327 156 -514 333
+-913 861 -363 481 -571 689 -925 926 -800 533 -1809 643 -2693 293 -1532 -605
+-2293 -2324 -1697 -3834 532 -1347 1952 -2124 3355 -1835 542 111 1068 392
+1472 784 173 169 276 293 610 736 271 357 492 554 781 695 691 336 1552 191
+2021 -340 385 -436 460 -1045 194 -1564 -147 -286 -415 -590 -1156 -1312 -698
+-680 -816 -763 -1534 -1079 -485 -213 -659 -322 -853 -533 -542 -589 -271
+-1525 501 -1729 122 -32 351 -38 467 -11 304 70 554 255 757 559 76 113 179
+317 283 559 277 646 417 851 960 1413 267 277 767 770 940 927 388 352 732
+505 1135 504 435 0 813 -182 1087 -524 52 -65 76 -100 140 -205 75 -124 151
+-339 194 -550 22 -108 16 -532 -9 -640 -42 -180 -93 -339 -134 -420 -36 -70
+-39 -77 -60 -114 -149 -269 -338 -463 -758 -776 -475 -354 -696 -565 -922
+-880 -583 -813 -715 -1863 -351 -2785 603 -1527 2323 -2287 3833 -1693 1526
+600 2288 2325 1693 3833 -238 603 -570 1001 -1273 1525 -444 331 -633 530
+-788 831 -41 81 -53 106 -72 159 -28 77 -65 205 -92 320 -25 108 -31 532 -9
+640 43 211 119 426 194 550 64 105 88 140 140 205 421 525 1127 676 1730 371
+272 -138 438 -280 1122 -966 846 -846 954 -993 1270 -1725 192 -442 295 -614
+482 -803 232 -233 521 -351 822 -334 805 44 1257 937 816 1614 -169 258 -412
+436 -875 638 -296 129 -330 145 -481 220 -390 195 -543 315 -1143 899 -741
+722 -1009 1026 -1156 1312 -175 340 -205 738 -84 1091 294 857 1381 1248 2284
+822 318 -151 518 -337 890 -829 238 -314 361 -460 513 -607 845 -818 2061
+-1069 3137 -646 1296 509 2081 1868 1860 3221 -170 1039 -879 1919 -1860 2305
+-683 269 -1458 269 -2136 1 -404 -159 -764 -400 -1069 -715 -142 -147 -223
+-245 -460 -559 -296 -391 -427 -527 -660 -685 -695 -473 -1718 -364 -2231 236
+-378 443 -448 1039 -184 1553 147 286 415 590 1156 1312 601 586 751 704 1143
+899 151 75 185 91 481 220 463 202 706 380 875 638 393 603 82 1406 -613 1583
+-366 94 -742 -17 -1025 -303 -187 -189 -290 -361 -482 -803 -315 -730 -424
+-878 -1260 -1715 -585 -587 -738 -726 -957 -874 -372 -252 -833 -325 -1233
+-195 -267 86 -487 238 -671 464 -53 65 -76 99 -141 205 -75 124 -151 339 -194
+550 -22 108 -16 532 9 640 27 115 64 243 92 320 19 53 31 78 72 159 159 309
+336 493 823 858 245 184 389 302 524 433 1209 1170 1225 3042 37 4231 -606
+605 -1455 926 -2292 864z m-154 -2295 l0 -435 29 0 c25 0 65 45 382 435 l354
+434 267 1 268 0 -307 -362 c-540 -639 -598 -710 -598 -723 0 -12 173 -218 853
+-1017 l83 -98 -273 0 -274 0 -364 445 c-322 394 -367 445 -392 445 l-28 0 0
+-445 0 -445 -210 0 -210 0 0 1100 0 1100 210 0 210 0 0 -435z m548 -7996
+c1242 -135 1973 -1451 1428 -2574 -568 -1172 -2158 -1369 -2994 -370 -280 334
+-416 712 -416 1155 0 445 135 820 418 1158 307 366 706 574 1221 635 68 8 252
+6 343 -4z m-8923 -712 c229 -67 400 -237 461 -458 23 -81 26 -326 5 -409 -44
+-181 -178 -350 -341 -428 -142 -69 -175 -74 -527 -79 l-313 -5 0 -399 0 -399
+-205 0 -205 0 0 1100 0 1101 533 -3 c471 -3 539 -6 592 -21z m17998 -849 c109
+-480 208 -912 219 -960 19 -86 20 -88 49 -88 l29 0 0 960 0 960 205 0 205 0 0
+-1100 0 -1100 -397 0 -398 0 -214 948 c-118 521 -217 953 -219 960 -2 6 -17
+12 -33 12 l-29 0 0 -960 0 -960 -205 0 -205 0 0 1100 0 1100 398 0 397 0 198
+-872z m-8878 -8271 c229 -67 400 -237 461 -458 23 -81 26 -326 5 -409 -44
+-181 -178 -350 -341 -428 -142 -69 -175 -74 -527 -79 l-313 -5 0 -399 0 -399
+-205 0 -205 0 0 1100 0 1101 533 -3 c471 -3 539 -6 592 -21z M12426 13475
+c-349 -73 -616 -321 -708 -660 -31 -114 -31 -335 0 -450 70 -260 249 -474 495
+-590 229 -109 525 -109 754 -1 329 156 516 452 516 816 0 364 -187 660 -516
+816 -154 73 -383 102 -541 69z M3140 12989 l0 -321 273 4 c311 5 333 9 416 84
+72 64 94 128 89 254 -4 114 -35 182 -107 236 -75 58 -113 64 -408 64 l-263 0
+0 -321z M12260 3869 l0 -321 273 4 c311 5 333 9 416 84 72 64 94 128 89 254
+-4 114 -35 182 -107 236 -75 58 -113 64 -408 64 l-263 0 0 -321z"/>
+</g></symbol></svg>
+<div class="pre">Strona w przygotowaniu: część treści jest jeszcze przykładowa.</div>
+<nav aria-label="Menu">
+  <a class="brand" href="#start"><svg><use href="#mk"/></svg><span>Koło Naukowe<br>Procesów Poznawczych</span></a>
+  <div class="links" id="links"></div>
+  <span class="lang" title="Wersja angielska w przygotowaniu">PL · EN</span>
+</nav>
+<main id="view"></main>
+<footer class="band"><div class="in">
+  <div class="flock"><svg><use href="#mk"/></svg><span>Koło Naukowe<br>Procesów Poznawczych</span></div>
+  <div><p>kontakt@adres-kola.pl</p><p>Wydział, uczelnia · sala</p><p>Facebook · Instagram · LinkedIn</p></div>
+</div></footer>
+
+<script src="dane.js"></script>
+<script>
+{
+/* dane są w pliku dane.js */
+
+const ic={
+ wm:'<circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="32" cy="32" r="14" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="32" cy="32" r="5" fill="currentColor"/>',
+ ltm:'<rect x="8" y="10" width="48" height="10" rx="4" fill="currentColor"/><rect x="8" y="27" width="48" height="10" rx="4" fill="currentColor" opacity=".7"/><rect x="8" y="44" width="48" height="10" rx="4" fill="currentColor" opacity=".45"/>',
+ loop:'<path d="M32 32C38 20 56 20 56 32S38 44 32 32 8 20 8 32 26 44 32 32Z" fill="none" stroke="currentColor" stroke-width="4"/>',
+ int:'<circle cx="24" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="40" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="4"/><path d="M32 17A18 18 0 0 1 32 47A18 18 0 0 1 32 17Z" fill="currentColor"/>'
+};
+const areaIc={'Pamięć robocza':'wm','Pamięć długotrwała':'ltm','Interakcje WM-LTM':'loop','Interferencja':'int'};
+const areas=[['Pamięć robocza','Jak utrzymujemy i przetwarzamy informacje przez kilka sekund, i gdzie leżą granice jej pojemności.'],['Pamięć długotrwała','Jak wiedza i doświadczenia są zapisywane, utrwalane i przywoływane.'],['Interakcje WM-LTM','Jak pamięć robocza korzysta z wiedzy z pamięci długotrwałej i jak ją zasila.'],['Interferencja','Dlaczego podobne wspomnienia się zakłócają i jak sobie z tym radzimy.']];
+const svgI=k=>`<svg viewBox="0 0 64 64" aria-hidden="true">${ic[k]}</svg>`;
+const mon=['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
+const fmt=d=>{const[y,m,day]=d.split('-');return (day?(+day)+' ':'')+mon[m-1]+' '+y};
+const cols=['#2f4bd6','#111633','#ff5a3c'];
+const mark='<svg><use href="#mk"/></svg>';
+const head=(crumb,href,h,p,meta=[])=>`<header class="phead band"><div class="in">${crumb?`<a class="crumb" href="#${href}">← ${crumb}</a>`:''}<h1>${h}</h1>${p?`<p>${p}</p>`:''}${meta.length?`<div class="meta">${meta.map(m=>`<span>${m}</span>`).join('')}</div>`:''}</div></header>`;
+const projCard=p=>`<a class="card" href="#projekt-${p.id}"><div class="top"><span>${p.area}</span><span class="chip${p.on?' on':''}">${p.s}</span></div><h3>${p.t}</h3><p>${p.sum}</p><span class="go">Zobacz projekt →</span></a>`;
+const wsCard=w=>`<a class="card" href="#warsztat-${w.id}"><div class="top"><span>${fmt(w.d)} · ${w.len}</span><span class="chip${w.open?' c':''}">${w.open?'Zapisy otwarte':'Zakończone'}</span></div><h3>${w.t}</h3><p>${w.sum}</p><span class="go">Szczegóły →</span></a>`;
+const postRow=(p,i)=>`<a class="post" href="#wpis-${p.id}"><div class="th" style="background:${cols[i%3]}">${mark}</div><div><small>${p.cat} · ${fmt(p.d)} · ${p.min} min czytania</small><h3>${p.t}</h3><p>${p.sum}</p></div></a>`;
+let fType='Wszystko';
+const tlHtml=()=>{const types=['Wszystko','Plakat','Wystąpienie','Warsztaty'];
+ return `<div class="filters" id="filters">${types.map(t=>`<button type="button" aria-pressed="${t==fType}" data-t="${t}">${t}</button>`).join('')}</div><ol class="tl">${events.filter(e=>fType=='Wszystko'||e[1]==fType).map(([d,t,w,ti,a,pid])=>`<li><time>${fmt(d)}</time><div><b><span class="t">${t}</span>${pid?`<a href="#projekt-${pid}">${ti}</a>`:ti}</b><span>${w} · ${a}</span></div></li>`).join('')}</ol>`};
+
+const V={
+ start:()=>`<header class="hero band"><div class="in"><div><h1>Koło Naukowe Procesów Poznawczych</h1><p>Badamy, jak pamiętamy: pamięć roboczą, pamięć długotrwałą, ich współpracę i to, co się dzieje, gdy wspomnienia ze sobą kolidują.</p><div class="btns"><a class="btn f" href="#dolacz">Dołącz do nas</a><a class="btn" href="#projekty">Nasze projekty</a></div></div><div class="art" aria-hidden="true"><div class="halo"></div>${mark}</div></div></header>
+ <section class="band"><div class="in"><h2 class="s">Studenci, którzy robią prawdziwe badania</h2><p class="lead">Projektujemy eksperymenty, zbieramy dane i prezentujemy wyniki na konferencjach. Każdy członek koła prowadzi lub współprowadzi projekt pod opieką naukową.</p><div class="facts"><div><b>Rok</b><span>założenia koła</span></div><div><b>Wydział</b><span>i uczelnia</span></div><div><b>dr Imię Nazwisko</b><span>opiekun naukowy</span></div><div><b>${team.length}</b><span>członków</span></div><div><b>${projects.length}</b><span>projekty</span></div></div></div></section>
+ <section class="band" style="background:var(--soft)"><div class="in"><h2 class="s">Czym się zajmujemy</h2><p class="lead">Psychologia poznawcza pamięci, badana eksperymentalnie.</p><div class="areas">${areas.map(([h,p])=>`<article class="area">${svgI(areaIc[h])}<h3>${h}</h3><p>${p}</p></article>`).join('')}</div></div></section>
+ <section class="band"><div class="in"><h2 class="s">Projekty</h2><p class="lead">Każdy projekt ma swoją stronę z pytaniem, metodą i wynikami.</p><div class="cards">${projects.map(projCard).join('')}</div><a class="more" href="#projekty">Wszystkie projekty →</a></div></section>
+ <section class="band act"><div class="in"><h2 class="s">Aktywność</h2><p class="lead">Plakaty, wystąpienia i warsztaty. To nasze CV.</p><div class="counts">${['Plakat','Wystąpienie','Warsztaty'].map((t,i)=>`<div><b>${events.filter(e=>e[1]==t).length}</b>${['plakaty','wystąpienia','warsztaty'][i]}</div>`).join('')}<div><b>${grants.length}</b>granty</div></div><div id="tlBox">${tlHtml()}</div></div></section>
+ <section class="band"><div class="in"><h2 class="s">Najnowsze na blogu</h2><p class="lead">Piszą członkowie koła.</p>${posts.slice(0,2).map(postRow).join('')}<a class="more" href="#blog">Wszystkie wpisy →</a></div></section>
+ <section class="band" style="background:var(--soft)"><div class="in"><h2 class="s">Najbliższe warsztaty</h2><p class="lead">Otwarte także dla osób spoza koła.</p><div class="cards">${workshops.filter(w=>w.open).map(wsCard).join('')}</div><a class="more" href="#warsztaty">Wszystkie warsztaty →</a></div></section>
+ <section class="band"><div class="in"><h2 class="s">Granty</h2><p class="lead">Projekty, które otrzymały finansowanie.</p><div class="grants">${grants.map(([y,f,t,k])=>`<article class="gr"><small>${y} · ${f}</small><h3>${t}</h3><p>${k}</p></article>`).join('')}</div></div></section>`,
+ projekty:()=>head('Start','start','Projekty','Badania prowadzone przez członków koła, od planowania do prezentacji wyników.')+`<section class="band"><div class="in"><div class="cards">${projects.map(projCard).join('')}</div></div></section>`,
+ projekt:id=>{const p=projects.find(x=>x.id==id);if(!p)return V.projekty();const ev=events.filter(e=>e[5]==p.id);
+  return head('Projekty','projekty',p.t,p.sum,[p.s,p.area,p.when])+`<section class="band"><div class="in cols"><article class="prose">
+  <h2>Pytanie badawcze</h2><p>${p.q}</p>
+  <h2>Metoda</h2><ul>${p.m.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <h2>Wyniki</h2><div class="fig"><svg viewBox="0 0 440 180" aria-hidden="true"><line x1="40" y1="160" x2="420" y2="160" stroke="currentColor" stroke-width="3"/><line x1="40" y1="20" x2="40" y2="160" stroke="currentColor" stroke-width="3"/><rect x="90" y="70" width="70" height="90" rx="6" fill="currentColor"/><rect x="190" y="50" width="70" height="110" rx="6" fill="currentColor"/><rect x="290" y="95" width="70" height="65" rx="6" fill="currentColor"/></svg><p>Tu pojawi się wykres i krótki opis wyników, gdy analiza będzie gotowa.</p></div>
+  <h2>Prezentacje</h2>${ev.length?`<ol class="tl">${ev.map(([d,t,w,ti,a])=>`<li><time style="color:var(--blue)">${fmt(d)}</time><div><b><span class="t">${t}</span>${ti}</b><span>${w} · ${a}</span></div></li>`).join('')}</ol>`:'<p>Jeszcze nie prezentowano.</p>'}
+  <h2>Materiały</h2><ul class="files"><li><a href="#projekt-${p.id}">Plakat <span>PDF</span></a></li><li><a href="#projekt-${p.id}">Preregistracja <span>OSF</span></a></li><li><a href="#projekt-${p.id}">Dane i skrypty analizy <span>OSF</span></a></li></ul>
+  </article><aside class="side"><div><b>Zespół</b>${p.who}</div><div><b>Okres</b>${p.when}</div><div><b>Finansowanie</b>${p.fund}</div><div><b>Status</b><span class="chip${p.on?' on':''}">${p.s}</span></div><a class="btn b" href="#dolacz" style="justify-content:center">Chcę dołączyć do projektu</a></aside></div></section>`},
+ warsztaty:()=>head('Start','start','Warsztaty','Praktyczne zajęcia z narzędzi badawczych: programowanie eksperymentów, analiza danych, prezentowanie wyników.')+`<section class="band"><div class="in"><div class="cards">${workshops.map(wsCard).join('')}</div></div></section>`,
+ warsztat:id=>{const w=workshops.find(x=>x.id==id);if(!w)return V.warsztaty();
+  return head('Warsztaty','warsztaty',w.t,w.sum,[fmt(w.d),w.len,w.lvl])+`<section class="band"><div class="in cols"><article class="prose"><h2>Program</h2><ol class="steps">${w.plan.map(([a,b],i)=>`<li><i>${i+1}</i><div><b>${a}</b><span>${b}</span></div></li>`).join('')}</ol><h2>Co zabrać</h2><p>${w.bring}</p><h2>Materiały</h2><ul class="files"><li><a href="#warsztat-${w.id}">Slajdy <span>PDF</span></a></li><li><a href="#warsztat-${w.id}">Pliki do ćwiczeń <span>ZIP</span></a></li></ul></article>
+  <aside class="side"><div><b>Prowadzenie</b>${w.who}</div><div><b>Termin</b>${fmt(w.d)}, godzina, sala</div><div><b>Poziom</b>${w.lvl}</div>${w.open?`<form id="wsf"><label>Imię i nazwisko<input id="wsName" autocomplete="name"></label><label>E-mail<input id="wsMail" type="email" autocomplete="email"></label><button type="submit">Zapisz się</button><p class="msg" id="wsMsg" role="status"></p></form>`:'<span class="chip">Warsztaty się odbyły</span>'}</aside></div></section>`},
+ blog:()=>head('Start','start','Blog','Wyjaśnienia, relacje z konferencji i życie koła, pisane przez członków.')+`<section class="band"><div class="in narrow">${posts.map(postRow).join('')}</div></section>`,
+ wpis:id=>{const p=posts.find(x=>x.id==id);if(!p)return V.blog();
+  return head('Blog','blog',p.t,p.sum,[p.cat,fmt(p.d),p.min+' min czytania'])+`<section class="band"><div class="in narrow prose">${p.body.map(x=>`<p>${x}</p>`).join('')}<div class="mem" style="margin-top:30px"><div class="av">IN</div><div><b>${p.who}</b><span>Autor/ka wpisu, członek koła</span></div></div><a class="more" href="#blog">← Wszystkie wpisy</a></div></section>`},
+ zespol:()=>head('Start','start','Zespół','Zarząd, członkowie i opiekun naukowy koła.')+`<section class="band"><div class="in"><div class="sup"><div class="av">IN</div><div><h3 style="font-size:24px">dr Imię Nazwisko</h3><p style="margin:6px 0 0;color:var(--mut)">Opiekun naukowy · Zakład / Instytut · zainteresowania badawcze</p></div></div><div class="team">${team.map(([n,r],i)=>`<div class="mem"><div class="av" style="background:${cols[i%3]}">IN</div><div><b>${n}</b><span>${r}</span></div></div>`).join('')}</div></div></section>`,
+ dolacz:()=>head('Start','start','Dołącz do nas','Nie musisz mieć doświadczenia. Wystarczy ciekawość tego, jak działa pamięć.')+`<section class="band"><div class="in join"><ol class="steps"><li><i>1</i><div><b>Przyjdź na spotkanie</b><span>Dzień tygodnia, godzina, sala. Spotkania są otwarte.</span></div></li><li><i>2</i><div><b>Wybierz projekt</b><span>Dołącz do trwającego badania albo zaproponuj własne.</span></div></li><li><i>3</i><div><b>Badaj i prezentuj</b><span>Zbieraj dane, analizuj i jedź z nami na konferencje.</span></div></li></ol>
+  <form id="jf"><label>Imię i nazwisko<input id="jName" autocomplete="name"></label><label>E-mail<input id="jMail" type="email" autocomplete="email"></label><label>Który projekt Cię interesuje?<select id="jProj"><option>Jeszcze nie wiem</option>${projects.map(p=>`<option>${p.t}</option>`).join('')}</select></label><label>Kilka słów o sobie<textarea id="jText" rows="3"></textarea></label><button type="submit">Wyślij zgłoszenie</button><p class="msg" id="jMsg" role="status"></p></form></div></section>`
+};
+const nav=[['start','Start'],['projekty','Projekty'],['warsztaty','Warsztaty'],['blog','Blog'],['zespol','Zespół'],['dolacz','Dołącz']];
+const view=document.getElementById('view'),links=document.getElementById('links');
+const route=()=>{const h=location.hash.slice(1)||'start';let html,sec=h;
+ const m=h.match(/^(projekt|warsztat|wpis)-(.+)$/);
+ if(m){html=V[m[1]](m[2]);sec={projekt:'projekty',warsztat:'warsztaty',wpis:'blog'}[m[1]]}
+ else{html=(V[h]||V.start)();if(!V[h])sec='start'}
+ view.innerHTML=html;
+ links.innerHTML=nav.map(([k,l])=>`<a href="#${k}"${k==sec?' aria-current="page"':''}>${l}</a>`).join('');
+ window.scrollTo(0,0)};
+view.addEventListener('click',e=>{const b=e.target.closest('#filters button');if(b){fType=b.dataset.t;document.getElementById('tlBox').innerHTML=tlHtml()}});
+view.addEventListener('submit',e=>{e.preventDefault();const msg=e.target.querySelector('.msg');if(msg)msg.textContent='Formularz jeszcze nie działa. Napisz do nas na e-mail koła.'});
+addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
